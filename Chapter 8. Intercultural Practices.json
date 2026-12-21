@@ -1,0 +1,76 @@
+{
+  "chapterId": "chapter_08",
+  "chapterTitle": "Intercultural Practices",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "How does thinning differ from weeding? State the objectives of mulching and earthing up and mention two crops where each operation is generally practiced. State the importance of thinning and earthing up. *[Final 2025, Final 2021]*",
+      "answer": "**Thinning** is the removal of excess seedlings after germination to leave the desired plant population/spacing;\n**Weeding** is the removal of unwanted plants (weeds) competing with the crop for light, water, nutrients and space — thinning removes surplus crop plants, weeding removes a different, unwanted species.\n\n**Objectives of mulching:** conserve soil moisture (reduce evaporation), suppress weed growth, moderate soil temperature, reduce soil erosion and splash contamination of produce. Practised in strawberry and vegetable crops.\n\n**Objectives of earthing up:** support the plant against lodging, encourage tuber/rhizome development, cover exposed nodes/roots, improve drainage furrows. Practised in potato and sugarcane.\n\n**Importance of thinning:** ensures ideal plant population and optimum utilisation of sunlight, space, nutrients and water, avoiding overcrowding stress.\n**Importance of earthing up:** increases tuber number/size in potato (preventing greening/solarisation), closes spreading tillers in sugarcane (easing tying), creates ridges/furrows for drainage, and reduces weed population.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q2",
+      "question": "State the objectives of – (i) mulching, (ii) thinning, (iii) gap filling, (iv) weeding and (v) earthing up. What are the objectives of performing thinning, gap filling, mulching and weeding? *[Final 2023, Final 2024]*",
+      "answer": "(i) **Mulching:** conserve soil moisture by reducing evaporation, suppress weeds, moderate soil temperature.\n(ii) **Thinning:** remove excess/weak seedlings to achieve the desired, uniform plant population.\n(iii) **Gap filling:** re-sow or transplant into patches where germination failed, to restore a uniform stand.\n(iv) **Weeding:** remove weeds competing for light, water, nutrients and space, and (in dry condition) also break capillary pores to act as a natural mulch.\n(v) **Earthing up:** support the stem/root system against lodging, promote tuberisation, improve local drainage.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q3",
+      "question": "What do you mean by intercultural operations? Why is mulching necessary? How does weeding under dry condition act as natural mulching? Define mulching. Explain 'weeding in dry condition fulfills the objective of natural mulching'. *[Final 2019, Final 2020]*",
+      "answer": "**Intercultural operations** are the field operations carried out in a standing crop, after sowing/transplanting and before harvest, to support crop growth — weeding, thinning, gap filling, mulching, earthing up, irrigation and drainage.\n\n**Mulching** is covering the soil surface with straw, plastic film or loosened dry soil to conserve moisture, suppress weeds and regulate temperature; it is necessary because it cuts direct evaporative loss and keeps the root zone cooler/moister, directly improving crop establishment and yield in moisture-limited conditions.\n\n**Weeding in dry condition as natural mulching:** scraping/loosening the dry surface soil with a hoe (niri/khurpi) breaks the continuous capillary pores that would otherwise wick subsoil moisture up to the surface and lose it to evaporation; the loosened surface layer itself then acts as a dry 'dust mulch,' so dry weeding both removes weeds and conserves moisture at the same time.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q4",
+      "question": "Define and classify mulching. When and why is mulching necessary under Bangladesh condition? *[Final 2018]*",
+      "answer": "**Mulching** is covering the soil surface with straw, plastic film or loosened dry soil to conserve moisture, suppress weeds and regulate temperature.\n\n**Classification:** Natural mulching (surface soil loosened by implements such as niri/khurpi — essentially dry weeding) and Artificial mulching (straw, plastic film or other external material spread on the surface).\n\n**Necessity under Bangladesh conditions:** essential during the dry Rabi season on light/sandy soils to conserve scarce irrigation water, in strawberry and vegetable beds to keep fruit off wet soil and prevent rot, and generally wherever moisture conservation or weed suppression is critical to crop survival between irrigations.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q5",
+      "question": "Distinguish between thinning and gap filling. Why is weeding necessary for successful crop production? *[Final 2018]*",
+      "answer": "**Thinning** removes excess seedlings where germination/stand is too dense;\n**Gap filling** re-sows or transplants into patches where the stand is too sparse (germination failure) — thinning corrects over-population, gap filling corrects under-population, and both aim at the same ideal uniform plant stand.\n\n**Why weeding is necessary:** weeds compete directly with the crop for light, water, nutrients and space, and can also host pests/diseases; uncontrolled weeds can cause 20–40% or more yield loss, so timely weeding (within the crop's critical weed-free period) is essential for realising the crop's yield potential.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q6",
+      "question": "Define irrigation, classify its methods and mention the most common irrigation method used by farmers in Bangladesh with justification. Why is irrigation essential for crop production in Bangladesh? *[Final 2025, Final 2023, Final 2022, Final 2020, Final 2019]*",
+      "answer": "**Irrigation** is the application of water to the root zone of a crop, at the right time and in the required quantity, for optimum production.\n\n**Classification of methods:** Surface irrigation (free flooding, furrow, check-and-furrow, border/check-basin, border-strip, ring), Sub-surface irrigation, Sprinkler irrigation, Drip/trickle irrigation.\n\n**Most common method in Bangladesh:** surface (free) flooding, particularly for wetland (Boro/Aman) rice — justified because it needs no special field layout beyond levelling, requires minimal labour and matches the standing-water requirement of rice, even though it is the least water-use-efficient method (only about 20% of applied water is actually used by the plant).\n\n**Why irrigation is essential in Bangladesh:** uncertain and uneven monsoon rainfall; near-zero rainfall in the dry winter (Rabi) season; cultivation of high-yielding, irrigation-responsive varieties; and differences in the water-holding capacity of soils across AEZs that make rainfall alone unreliable for assured production.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q7",
+      "question": "Why is drainage as important as irrigation for crop production in Bangladesh? Why are both irrigation and drainage equally important? *[Final 2025, Final 2024, Final 2021, Final 2018]*",
+      "answer": "Excess water is as damaging as water deficit — waterlogging excludes oxygen from the root zone, causes root death, nutrient-uptake failure and susceptibility to disease, and delays field operations; in a monsoon-dominated, flood-prone country, drainage is therefore just as essential as irrigation to keep the root zone in the moisture range the crop can actually use, especially for upland crops grown in the rainy season or on fields prone to waterlogging after heavy rain.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q8",
+      "question": "Define irrigation and drainage. Compare and contrast between sprinkler irrigation and drip irrigation. Briefly explain the surface/sub-surface/sprinkler/flood and furrow methods of irrigation. *[Final 2023, Final 2022, Final 2021, Final 2020, Final 2018]*",
+      "answer": "**Irrigation** — the application of water to the root zone of a crop, at the right time and in the required quantity, for optimum production.\n**Drainage** is the removal of excess surface or subsurface water from the field to prevent root-zone waterlogging.\n\n**Sprinkler vs drip irrigation:**\n• **Sprinkler** sprays water overhead through pressurised nozzles, mimicking rainfall, suited to undulating land and close-growing crops, with moderate water-use efficiency and some loss to wind drift/evaporation.\n• **Drip (trickle)** irrigation delivers water directly to the root zone through emitters at low pressure, giving the highest water-use efficiency, reduced weed growth and the option of fertigation, but at higher installation cost and with a need for filtration against emitter clogging — generally suited to row/orchard crops with wider spacing rather than closely sown cereals.\n\n**Surface irrigation:** water applied directly to the field surface from a field channel (includes flood and furrow methods).\n**Free-flooding:** continuous or intermittent flooding, the common method for wetland rice — easy and low-labour but inefficient (~20% use efficiency) and unsuitable for waterlogging-sensitive crops.\n**Furrow method:** water run along furrows between crop rows (potato, cabbage, sugarcane, cotton) — reduces soil contact/evaporation and is more uniform than flooding, but costs more and cannot serve all crops.\n**Sub-surface irrigation:** water delivered below the surface directly to the root zone, minimising surface evaporation.\n**Sprinkler/drip:** as above.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q9",
+      "question": "Short notes: Gap filling, Mulching, Drainage, Earthing up, Top dressing, Flood irrigation, Sprinkler irrigation. *[Final 2025, Final 2024, Final 2022, Final 2021, Final 2019, Final 2018]*",
+      "answer": "**Gap filling:** re-sowing/re-transplanting into patches of crop-stand failure to restore uniform density.\n\n**Mulching:** covering the soil surface to conserve moisture, suppress weeds and moderate temperature.\n\n**Drainage:** removal of excess water from the root zone to prevent waterlogging.\n\n**Earthing up:** piling loose soil around the plant base for support, tuberisation and local drainage.\n\n**Top dressing:** surface application of (usually nitrogenous) fertiliser to a standing crop at a later growth stage.\n\n**Flood irrigation:** continuous/intermittent surface flooding, the common method for wetland rice.\n\n**Sprinkler irrigation:** overhead pressurised application that mimics rainfall, suited to undulating or close-growing crop land.",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q10",
+      "question": "List the objectives of irrigation. *[Possible — not yet in CT/Final history]*",
+      "answer": "To supply the crop with water at the right time and in the required quantity for optimum growth and yield; to ensure germination and establishment; to meet the water requirement during critical growth stages; to leach salts from the root zone in saline soils; to cool the crop canopy under high temperature stress; and to enable cultivation of high-yielding varieties in the dry season.",
+      "marks": 5,
+      "type": "broad"
+    }
+  ]
+}
