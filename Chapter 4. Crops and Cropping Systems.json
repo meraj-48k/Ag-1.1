@@ -1,0 +1,97 @@
+{
+  "chapterId": "chapter_04",
+  "chapterTitle": "Crops and Cropping",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Define crop / crops and cropping systems with examples. What is cropping system? *[CT 2024, CT 2023, CT 2022, Final 2025, Final 2023, Final 2022, Final 2019]*",
+      "answer": "**Crop** — in the broad sense, any living being (plant or animal) raised for direct or indirect benefit (cultivated plants, poultry, cattle, fish, silkworm etc.). More specifically, crops are plants cultivated with proper care and management that supply raw materials for sustaining human and livestock life — e.g. rice crop, wheat crop, cole crops.\n\n**Cropping system** refers to the crops, crop sequence and management techniques used on a particular field over a period of time — it encompasses all spatial and temporal aspects of managing an agricultural system, traditionally structured to maximise yield. Example: T.Aman rice–Mustard–Boro rice.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q2",
+      "question": "Write down the agronomic classification of crops with examples. Classify field crops based on use/utilization with examples. *[Final 2025, Final 2022, Final 2021, Final 2020, Final 2019, Final 2018, CT 2018, CT 2016]*",
+      "answer": "1. **Cereal crops** — cultivated grasses grown for edible starchy grain (caryopsis): rice, wheat, maize, barley, sorghum (family Poaceae).\n2. **Oilseed crops** — seeds rich in fatty acids for vegetable oil: mustard, soybean, sesame, groundnut, linseed.\n3. **Pulse crops** — protein-rich legume seeds: lentil, kheshari, chickpea, mungbean, blackgram.\n4. **Fibre crops** — grown for fibre: cotton (seed fibre), jute, mesta (stem/bark fibre).\n5. **Sugar crops** — grown for sugar: sugarcane, sugar beet, date palm, palmyra palm.\n6. **Narcotic crops** — stimulating/numbing effect: tobacco, Indian hemp, poppy.\n7. **Beverage crops** — tea, coffee, cocoa.\n8. **Forage crops** — vegetative matter for animal feed (hay, silage, fodder): maize, sorghum, Ipil ipil.\n9. **Green-manuring crops** — grown to be ploughed in as manure: dhaincha, lajjabati.\n10. **Tuber crops** — potato.\n11. **Root crops** — sweet potato, radish.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q3",
+      "question": "What is multiple cropping? State the different forms of multiple cropping systems / sequential and intercropping systems with examples. *[Final 2025, Final 2024, Final 2023, Final 2022, Final 2020, CT 2016]*",
+      "answer": "**Multiple cropping** is the practice of growing more than one crop on the same field in one year, either in sequence or at the same time.\n\n1. **Sequential cropping** (crops grown one after another in the same field):\n   (a) Double cropping — two crops/year, e.g. Jute–Fallow–Wheat;\n   (b) Triple cropping — three crops/year, e.g. Jute–T.Aman rice–Wheat;\n   (c) Quadruple cropping — four crops/year, e.g. Jute–T.Aman rice–Potato–Red Amaranth;\n   (d) Ratoon cropping — regrowth from the stubble of the main crop, e.g. sugarcane, banana.\n\n2. **Intercropping/simultaneous cropping** (two or more crops grown together with inter-crop competition):\n   (a) Mixed intercropping — no distinct row arrangement, e.g. lentil + mustard;\n   (b) Row intercropping — one or more crops in rows, e.g. cabbage between sugarcane rows;\n   (c) Relay intercropping — second crop sown before the first is harvested, e.g. kheshari sown two weeks before T.Aman harvest;\n   (d) Strip intercropping — crops in alternating strips, e.g. maize, mustard and potato in different strips.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q4",
+      "question": "Differentiate sequential cropping from simultaneous cropping / intercropping / monocropping from monoculture. State the different forms/types of sequential cropping with examples. *[CT 2025, CT 2024, CT 2022, Final 2022, Final 2021, Final 2019]*",
+      "answer": "**Sequential cropping** grows crops one after another in the same field, with no inter-crop competition;\n**Simultaneous (inter)cropping** grows two or more crops together on the same field at the same time, with competition during all or part of the growth cycle.\n\n**Monocropping** is growing a single crop year after year on the same land (e.g. rice, sugarcane);\n**Monoculture/sole cropping** is growing just one crop variety alone in a pure stand within a single season.\n\n**Forms of sequential cropping:** double, triple, quadruple and ratoon cropping.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q5",
+      "question": "State the advantages and disadvantages of multiple cropping. Describe the advantages of multiple cropping over mono cropping. *[Final 2024, Final 2023]*",
+      "answer": "**Advantages:** higher total yield and return than sole cropping; insurance against crop failure; legume rotation maintains soil N fertility; increases and distributes employment through the year; raises cropping intensity; maximises use of land, residual fertiliser/moisture and management; reduces pest/disease build-up through ecosystem diversity; improves stability of food/feed supply; better weed control; widens choice of variety to match agro-ecology and market; physical support and shade from one crop to another; erosion control through continuous ground cover; full yield of the main crop plus partial yield of the companion crop.\n\n**Disadvantages:** mechanical planting and harvesting become difficult; management is more complex than sole cropping; intensive cropping can cause nutrient mining and soil-health decline if not managed properly.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q6",
+      "question": "Define (i) Catch crop (ii) Silage crop (iii) Soiling crop (iv) Trap crop (v) Cash crop / Companion crop / Restorative crop with examples. *[CT 2025, CT 2024, CT 2023, CT 2022, Final 2023]*",
+      "answer": "1. **Catch/emergency crop** — a quick-growing crop grown to substitute a failed main crop, e.g. blackgram, millets, clover.\n2. **Cash crop** — grown to generate cash rather than subsistence, e.g. jute, tobacco, sugarcane, cotton.\n3. **Companion crop** — intercropped with another crop, each harvested separately, e.g. onion/garlic with cotton, soybean with maize.\n4. **Silage crop** — preserved green by partial fermentation, e.g. maize, sorghum, legumes.\n5. **Restorative crop** — enriches/restores soil fertility, typically legumes fixing N in root nodules, e.g. cowpea, dhaincha.\n6. **Smother crop** — suppresses weeds by dense, fast-growing foliage, e.g. barley, mustard, cowpea.\n7. **Cover crop** — protects soil from erosion with ground-covering foliage, e.g. blackgram, groundnut, grasspea.\n8. **Mulch crop** — grown to conserve soil moisture with thick multi-layered foliage, e.g. cowpea.\n9. **Soiling crop** — harvested green and fed fresh to livestock without curing, e.g. napier grass, cowpea, para grass.\n10. **Trap crop** — attracts pests away from the main crop, e.g. napier grass as a border crop to protect corn from stem borer.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q7",
+      "question": "Define millets. Cite two examples of millets. *[CT 2023]*",
+      "answer": "**Millets** are a group of small-seeded cereal grasses, hardy and short-duration, grown mainly on marginal, drought-prone land for grain and fodder. Examples: foxtail millet (kaon) and proso millet (cheena).",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q8",
+      "question": "Name two rice and two mustard cultivars that could be fitted in T. aman rice–Mustard–Boro rice cropping system. *[CT 2024, CT 2023]*",
+      "answer": "**Rice:** BRRI dhan49 or BRRI dhan87 (T.Aman, short-duration HYV) and BRRI dhan28 or BRRI dhan29 (Boro).\n**Mustard:** BARI Sarisha-14 and BARI Sarisha-15 (short-duration varieties that fit the narrow turnaround window between T.Aman harvest and Boro transplanting).",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q9",
+      "question": "What is cropping intensity? Determine the cropping intensity of Bangladesh (given data). *[CT 2025, CT 2022]*",
+      "answer": "**Cropping intensity** is the ratio of total cropped area to net cropped area of a region, expressed as a percentage:\nCropping Intensity (%) = (Total Cropped Area / Net Cropped Area) × 100.\n\n**Worked example (BBS 2019 data):** single cropped area 2222.492 ha, double cropped 3929.828 ha, triple cropped 1772.489 ha, quadruple cropped 27.115 ha; Net cropped area = 7951.924 ha; Total cropped area = 15,508.075 ha → Cropping intensity = (15508.075/7951.924)×100 = **195.02%**.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q10",
+      "question": "Short notes: Relay intercropping, Cropping intensity, Slash & burn farming, Cereal crops, Crop rotation, Intercropping, Floating bed culture, Hydroponic culture, Shifting cultivation, Cropping pattern, Floating rice seed bed. *[CT 2022, Final 2025, Final 2024, Final 2023, Final 2022, Final 2020, Final 2019, Final 2018]*",
+      "answer": "**Relay intercropping:** second crop sown before the first is harvested, into its standing growth (e.g. kheshari in standing T.Aman).\n\n**Cropping intensity:** (Total cropped area/Net cropped area)×100.\n\n**Slash & burn (shifting cultivation):** land cleared by cutting and burning vegetation, cropped for 2–3 years, then abandoned for 10+ years to regain fertility; also called Jhum cultivation in the hill tracts.\n\n**Cereal crops:** cultivated grasses grown for starchy grain (rice, wheat, maize, barley, sorghum).\n\n**Crop rotation:** a regular, recurring succession of different crops grown on the same land over a fixed cycle of years (e.g. a 4-plot, 4-year rotation of Boro–Wheat–Lentil–Mustard, rotated each year); benefits include weed/pest/disease control, maintenance of soil organic matter and N supply, erosion protection, and reduced financial risk.\n\n**Intercropping:** growing two or more crops simultaneously on the same field with inter-crop competition (mixed, row, relay or strip forms).\n\n**Floating bed (Baira) culture:** crops raised on rafts of water hyacinth and organic residue in permanently flooded lowlands (e.g. Pirojpur, Barisal haor/bil areas), allowing cultivation where conventional land preparation is impossible.\n\n**Hydroponic culture:** growing plants in a nutrient solution (water + fertiliser), with or without an inert support medium (sand, gravel, rockwool); allows cultivation in haor areas and soil-less environments and reduces pesticide need.\n\n**Shifting cultivation:** as above (slash-and-burn).\n\n**Cropping pattern:** the yearly sequence and spatial arrangement of crops (including fallow) grown on a piece of land, shaped by climatic, edaphic, hydrological and socio-economic factors; e.g. Boro rice–Fallow–T.Aman rice covers about 27% of Bangladesh's net cropped area.\n\n**Floating rice seed bed:** a nursery raised on a buoyant raft/platform in waterlogged conditions, used where conventional ground nurseries are not feasible.",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q11",
+      "question": "Differentiate between dry land, wetland and dyke culture. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Dry land culture** is cultivation entirely under natural rainfall without irrigation, suited to drought-resistant, quick-maturing crops where annual rainfall exceeds about 250 mm.\n\n**Wetland culture** is cultivation in low-lying areas inundated at or near the soil surface, supporting hydrophytic crops such as rice.\n\n**Dyke/dike culture** raises crops/vegetables on the raised earthen embankments (ghers) around fish ponds, usually without chemical fertiliser or pesticide, letting farmers use land that would otherwise stay unused.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q12",
+      "question": "List the advantages and disadvantages of shifting cultivation. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Advantages:** helps eliminate weeds, insects and soil pathogens; ash from burning supplies nutrients to a small cleared area; low external input, organic method; serves as a form of weed control.\n\n**Disadvantages:** causes deforestation and loss of site fertility over time; promotes soil erosion; burning causes air pollution; cannot sustain a large population; restricts intensity of land use.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q13",
+      "question": "Short Note: Factors determining cropping pattern. *[Possible — not yet in CT/Final history]*",
+      "answer": "Climatic factors (temperature, rainfall, day length, humidity), edaphic factors (topography, soil type/pH/moisture/organic matter/fertility), hydrological factors (occurrence, timing and depth of flooding), and socio-economic factors (market access, input/credit availability, infrastructure, labour wage).",
+      "marks": 2,
+      "type": "short"
+    }
+  ]
+}
