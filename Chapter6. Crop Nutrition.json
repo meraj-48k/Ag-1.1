@@ -1,0 +1,118 @@
+{
+  "chapterId": "chapter_06",
+  "chapterTitle": "Crop Nutrition",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Define essential plant nutrients/plant nutrient elements. Mention/state the criteria of essentiality of plant nutrients/plant nutrient elements. *[CT 2025, CT 2018, CT 2016, Final 2025, Final 2023, Final 2021, Final 2020, Final 2019, Final 2018]*",
+      "answer": "**Essential plant nutrients** are those chemical elements that directly take part in plant growth and metabolism and without which the plant cannot complete its normal life cycle.\n\n**Arnon's (1954) criteria of essentiality:**\n1. The plant is unable to grow normally or complete its life cycle in the element's absence.\n2. The element's role is specific and cannot be replaced by another element.\n3. The element plays a direct role in plant metabolism.\n4. The plant shows a deficiency symptom specific to that element, which is corrected/prevented only by supplying that element.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q2",
+      "question": "List/name the macro- and micronutrients along with their available forms and sources of absorption. Distinguish between macro and micro nutrients. *[CT 2025, CT 2016, Final 2025, Final 2023, Final 2022, Final 2019]*",
+      "answer": "**Macronutrients** (required in larger amount, ≥1000 µg/g dry matter): C, H, O, N, P, K, Ca, Mg, S — mostly structural, needed in bulk.\n\n**Micronutrients** (trace elements, <100 µg/g dry matter): Fe, Mn, Zn, B, Cu, Mo, Cl — mostly enzymatic/catalytic roles.\n\nAmong macronutrients, N, P and K are used in the greatest quantity and are called **primary macronutrients** (must be replenished most often); Ca, Mg and S are **secondary macronutrients**.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q3",
+      "question": "Name the essential plant nutrient elements with their source(s) and form(s) of absorption. Classify essential plant nutrient elements with examples. *[Final 2024, Final 2023, Final 2022, Final 2018]*",
+      "answer": "C, H, O absorbed from air/water as CO₂ and H₂O.\nN absorbed as NH₄⁺/NO₃⁻.\nP as H₂PO₄⁻/HPO₄²⁻.\nK as K⁺.\nCa as Ca²⁺.\nMg as Mg²⁺.\nS as SO₄²⁻.\nMicronutrients (Fe²⁺, Mn²⁺, Zn²⁺, Cu²⁺, B as H₃BO₃, Mo as MoO₄²⁻, Cl⁻) absorbed in ionic/molecular form from the soil solution.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q4",
+      "question": "What are the functions and deficiency symptoms of phosphorus/nitrogen/potassium/sulphur/zinc/boron in plants/rice plants? What happens when nitrogen is applied in excess? *[Final 2025, Final 2024, Final 2022, Final 2021, Final 2020, Final 2019, Final 2018, CT 2018, CT 2016]*",
+      "answer": "**Nitrogen (N)** — Function: constituent of chlorophyll, amino acids, protein and enzymes; controls carbohydrate assimilation and vegetative growth. Deficiency: leaves pale green to yellow (older leaves first), stunted tillering/branching, thin stems, hastened but poor-quality maturity. Excess N: delays maturity, causes excessive vegetative growth and lodging, lowers disease resistance and reduces fruit/grain quality.\n\n**Phosphorus (P)** — Function: constituent of cell nucleus, essential for cell division, promotes root development, hastens maturity and grain formation, increases disease resistance. Deficiency: stunted growth, delayed flowering/fruiting, restricted root growth, leaves/stems may show a reddish-purple tinge.\n\n**Potassium (K)** — Function: activates enzymes, aids translocation of carbohydrates, strengthens stems against lodging, improves disease resistance and grain quality. Deficiency: mottled chlorosis with scorched/necrotic leaf margins starting at the oldest leaves, poor root system, stunted and bushy growth, increased lodging.\n\n**Sulphur (S)** — Function: constituent of amino acids (cystine, methionine) and proteins, essential for chlorophyll formation and oil synthesis in oilseeds. Deficiency: uniform yellowing of younger leaves (unlike N, which yellows older leaves first), stunted growth, delayed maturity.\n\n**Zinc (Zn)** — Function: activates enzymes, essential for auxin (growth hormone) synthesis. Deficiency: interveinal chlorosis, shortened internodes ('little leaf'/rosetting), delayed maturity — common in rice on alkaline and calcareous soils.\n\n**Boron (B)** — Function: essential for cell-wall formation, pollen germination and sugar translocation. Deficiency: death of growing points, brittle/deformed leaves, poor flower/seed set and hollow-heart in root crops.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q5",
+      "question": "Differentiate mobile nutrients from immobile ones. *[Final 2021]*",
+      "answer": "**Mobile nutrients** (N, P, K, Zn, Mg) can be translocated from older to younger tissue when supply is short, so deficiency symptoms appear first on older leaves.\n\n**Immobile nutrients** (B, Ca, Cl, Cu, Co, Si, S, Mo) cannot be relocated once deposited, so deficiency symptoms appear first on the younger/newer leaves.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q6",
+      "question": "'A productive soil is always fertile, whereas a fertile soil is not always productive.' / A soil may be fertile but may not be productive — Explain. Explain why a productive soil must be fertile. *[CT 2025, Final 2021, CT 2016]*",
+      "answer": "**Soil fertility** is the inherent capacity of a soil to supply essential nutrients in adequate, balanced amounts.\n\n**Soil productivity** is the capacity of a soil to produce economic crop yield under a given management system — it depends on fertility plus other factors (moisture, aeration, temperature, absence of toxicity, management).\n\nA soil can be nutrient-rich (fertile) yet fail to produce a crop if it suffers waterlogging, salinity, poor structure, drought or adverse climate — hence fertile but not productive. Conversely, for a soil to be productive it must, at minimum, possess adequate fertility — a nutrient-poor soil cannot be made productive by good physical conditions alone — so productivity presupposes fertility, but fertility alone does not guarantee productivity.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q7",
+      "question": "Define soil fertility and productivity. Write down the agronomic/economic means of improving/maintaining soil fertility and productivity. *[Final 2023, Final 2020, Final 2019, Final 2018, Final 2022]*",
+      "answer": "**Soil fertility** is the inherent capacity of a soil to supply essential nutrients in adequate, balanced amounts.\n**Soil productivity** is the capacity of a soil to produce economic crop yield under a given management system.\n\n**Agronomic means of improving/maintaining fertility and productivity:** balanced and integrated use of organic manure, chemical fertiliser and bio-fertiliser; legume-inclusive crop rotation; green manuring; proper tillage to maintain good tilth; efficient irrigation and drainage to avoid water stress/waterlogging; residue retention/incorporation instead of burning; liming of acid soils; soil-test-based nutrient recommendation; erosion control; and avoidance of continuous mono-cropping that mines a single set of nutrients.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q8",
+      "question": "Distinguish between fertilizers and manures. Name five/seven commonly used fertilizers in Bangladesh with their chemical formulae and nutrient contents. Name any ten fertilizers used for N, P, K, S and Zn. *[CT 2018, CT 2016, Final 2025, Final 2024, Final 2023, Final 2020, Final 2019, Final 2018]*",
+      "answer": "**Manures** are bulky organic materials (FYM, compost, green manure) of relatively low and variable nutrient content that also improve soil physical properties and add organic matter;\n**Fertilisers** are concentrated, chemically defined inorganic (or synthetic organic) products with a fixed, high nutrient content.\n\n**Fertilisers with formula and content:**\n• Urea — CO(NH₂)₂ — 46% N\n• Ammonium sulphate — (NH₄)₂SO₄ — 21% N\n• Triple super phosphate (TSP) — Ca(H₂PO₄)₂·H₂O — 48% P₂O₅ (21.12% P)\n• Di-ammonium phosphate (DAP) — (NH₄)₂HPO₄ — 54% P₂O₅ (18% N)\n• Muriate of potash (MoP) — KCl — 60% K₂O (49.80% K)\n• Gypsum — CaSO₄·H₂O — 33% Ca, 18% S\n• Zinc sulphate — ZnSO₄ — 36% Zn, 18% S\n• Boric acid — H₃BO₃ — 17% B",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q9",
+      "question": "Describe the different methods of applying fertilizers to field crops. Briefly describe different localized placement methods / basal application, top dressing, deep placement and foliar application. Give an illustration of the USG placement in rice field. *[Final 2025, Final 2021, Final 2019, Final 2018]*",
+      "answer": "**Methods of fertiliser application:**\n(1) Broadcasting — even hand/spreader application over the field before or after sowing (used for FYM, compost, urea, superphosphate, lime);\n(2) Placement/localized placement — fertiliser placed close to the seed/root zone for efficient uptake;\n(3) Starter solution — a dilute nutrient solution applied at transplanting;\n(4) Application through irrigation water (fertigation);\n(5) Injection;\n(6) Spraying/foliar application.\n\n**Basal application:** the full or part dose applied and incorporated before/at sowing.\n**Top dressing:** fertiliser (usually N) applied on the soil surface around the growing crop at a later growth stage.\n**Deep placement:** fertiliser placed below the soil surface near the root zone to reduce loss — e.g. Urea Super Granule (USG).\n**Foliar application:** dilute nutrient solution sprayed directly on leaves for rapid, small-dose correction (especially micronutrients).\n\n**USG placement illustration:** one 1.8 g USG briquette is pushed 7–10 cm deep into the reduced (anaerobic) soil layer at the centre point of four rice hills, 7–10 days after transplanting, under standing water. This keeps nitrogen in the reduced zone, cutting volatilisation/leaching losses and raising nitrogen-use efficiency by 30–35% compared with broadcast urea.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q10",
+      "question": "State the causes of loss of nitrogen from urea with chemical reaction. Mention the reaction take place while nitrogen is lost from urine. *[Final 2023, CT 2016]*",
+      "answer": "**Loss pathways of N from urea:** ammonia volatilisation, leaching (as NO₃⁻) and denitrification.\n\n**Hydrolysis:** CO(NH₂)₂ + 2H₂O → (NH₄)₂CO₃ → 2NH₄⁺ + CO₃²⁻; then NH₄⁺ + OH⁻ → NH₃(g) (volatilisation) + H₂O.\n\n**Denitrification** (under waterlogged/anaerobic conditions): NO₃⁻ → NO₂⁻ → NO → N₂O → N₂(g) (gaseous loss).\n\nNitrogen loss from animal urine occurs similarly — urea in urine hydrolyses rapidly (via urease) to ammonium carbonate, which volatilises as ammonia gas at the soil/litter surface.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q11",
+      "question": "Name five important manures usually used in Bangladesh. State the characteristics of good compost. *[CT 2016]*",
+      "answer": "**Five important manures:** Farmyard manure (FYM), compost, cowdung, poultry manure, green manure (dhaincha).\n\n**Characteristics of good compost:** well decomposed, dark brown/black, crumbly texture with no foul smell; balanced C:N ratio (~20:1); free of weed seeds and pathogens due to the heat of composting; reasonably high and stable nutrient content.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q12",
+      "question": "How will you manage/maintain soil fertility through agronomic management/agronomic manipulation? *[Final 2024, Final 2019]*",
+      "answer": "Through balanced fertilisation based on soil test, inclusion of legumes/green manure in rotation, residue recycling, integrated use of organic + inorganic + bio-fertiliser, correct tillage and water management to avoid erosion/leaching/waterlogging, liming where needed, and avoiding continuous mono-cropping of nutrient-exhaustive crops.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q13",
+      "question": "Short notes: Nano fertilizer / Nano fertilization, Characteristics of manures and fertilizers, Soil fertility and productivity, Deficiency symptoms of phosphorous, Role of potassium in crop plants. *[Final 2025, Final 2024, Final 2023, Final 2022, Final 2021, Final 2020, Final 2019]*",
+      "answer": "**Nano fertiliser/nano fertilization:** fertiliser formulated at the nanoscale (particle size <100 nm) so that nutrients are released slowly and taken up more efficiently through leaves/roots, cutting the total quantity of fertiliser needed and reducing environmental loss — e.g. nano-urea, nano-zinc.\n\n**Characteristics of manures and fertilisers:** manures are bulky, low-but-balanced nutrient content, organic-matter-building, slow-release; fertilisers are concentrated, high and specific nutrient content, fast-acting, but contribute little organic matter.\n\n**Soil fertility and productivity:** as defined above.\n\n**Deficiency symptoms of phosphorus:** stunted growth, delayed flowering/fruiting, restricted root growth, leaves/stems may show a reddish-purple tinge.\n\n**Role of potassium:** activates enzymes, aids translocation of carbohydrates, strengthens stems against lodging, improves disease resistance and grain quality.",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q14",
+      "question": "Classify fertilizers on the basis of physical state, solubility, soil reaction and number of nutrients. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Physical state:** solid (urea, TSP, MoP), liquid (liquid ammonia, nutrient solution), gaseous (NH₃, CO₂).\n\n**Solubility:** quickly/readily soluble (prilled urea, TSP) versus slowly soluble (USG).\n\n**Soil reaction:** acidic (urea, ammonium sulphate) versus basic (sodium nitrate, calcium nitrate).\n\n**Number of nutrients:** single/straight (urea, MoP — one nutrient), compound (DAP — more than one nutrient via chemical bonding; complete = contains all 3 primary nutrients, incomplete = contains 2), and mixed fertiliser (physically blended, not chemically bonded).",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q15",
+      "question": "Classify organic manures. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Bulky organic manure:** compost, farmyard manure (FYM), sewage & sludge, green manure.\n\n**Concentrated/edible-source manure:** oil cake.\n\n**Non-edible slaughterhouse by-products:** blood meal, bone meal.\n\n**Fish products:** fish meal, guano.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q16",
+      "question": "Short Note: Biofertilizer. *[Possible — not yet in CT/Final history]*",
+      "answer": "A **biofertiliser** is a product containing living micro-organisms that, when applied to seed, soil or plant, colonise the rhizosphere and promote plant growth by increasing the supply/availability of a nutrient, e.g. Rhizobium biofertiliser (N-fixation in legumes), Azotobacter biofertiliser, blue-green algae (BGA) and Azolla (both used as biological N sources in rice).",
+      "marks": 2,
+      "type": "short"
+    }
+  ]
+}
