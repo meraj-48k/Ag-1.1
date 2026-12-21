@@ -1,0 +1,69 @@
+{
+  "chapterId": "chapter_07",
+  "chapterTitle": "Planting Materials and Methods",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is planting material? Classify planting materials of crops / with examples. Define and classify planting materials with examples. *[Final 2024, Final 2021, Final 2020, Final 2018]*",
+      "answer": "**Planting material** is any part of a crop plant — vegetative or reproductive — that is planted for propagation and crop production.\n\n**Classification:**\n(1) **Sexual propagule** — produced by the union of pollen and egg, i.e. true seed, e.g. rice seed.\n(2) **Asexual/vegetative propagule** — a vegetative part (stem, root, leaf) that regenerates a genetically identical new plant, e.g. setts (sugarcane), crown (pineapple), suckers (banana), rhizomes (ginger).",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q2",
+      "question": "What are the determinants of planting depth, density and geography of a crop? Why are planting density and geometry important in crop production? State the importance of optimal plant population in crop production. *[Final 2024, Final 2022, Final 2021, Final 2023]*",
+      "answer": "**Determinants of sowing depth:** seed size (larger seed → deeper sowing; typically 2–4× seed diameter — e.g. wheat/rice 2–4 cm, beans/peas 3–5 cm, maize/soybean 4–8 cm); soil moisture (shallower in wet/heavy soil, deeper in light/dry soil); soil structure (fine tilth gives better seed-soil contact); light affinity (positive-photoblastic seeds sown <1 mm deep).\n\n**Determinants of planting density:** soil fertility (lower density on poor soil); soil structure/type (crop-specific — rice tolerates clay, groundnut does not); water availability (lower density where water is limiting); tillering capacity (low-tillering crops need higher density, cereals with good tillering can use lower density); time of planting (late-planted crops need higher density to compensate for shortened vegetative growth).\n\n**Importance of optimal density/geometry/population:** ensures full utilisation of light, nutrients, water and space; avoids both inter-plant competition (overcrowding) and wasted land (under-planting); directly determines yield per unit area, uniformity of maturity and ease of intercultural operations.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q3",
+      "question": "Briefly describe the planting methods of field crops. State the planting methods of crops. Briefly explain broadcasting, dibbling and transplanting methods. Write down the merits and demerits of transplanting and broadcasting methods. *[Final 2025, Final 2022, Final 2020, Final 2019, Final 2018]*",
+      "answer": "1. **Direct seeding** — using seed directly as the planting material:\n   (a) **Broadcasting** — random, even spreading of seed over the seedbed surface, by hand or mechanically.\n   **Advantages:** easy, quick, cheap; covers large area fast; needs no sowing implement; usual method for mixed cropping; low labour.\n   **Disadvantages:** uneven germination/stand; higher seed rate needed; costlier weeding/thinning; intercultural operations difficult; unpredictable yield.\n\n   (b) **Dibbling** — placing seed(s) in a hole/pit at fixed spacing and depth.\n   **Advantages:** only the seeding zone need be prepared; less seed, rapid/uniform germination, good seedling vigour; facilitates intercultural care; easy to calculate population/yield.\n   **Disadvantages:** uneven germination if depth is not uniform; more laborious/time-consuming/expensive than broadcasting.\n\n   (c) **Drilling** — dropping seed in rows/furrows of set depth and spacing, often with simultaneous placement of fertiliser.\n   **Advantages:** less seed than broadcasting; easier mechanical weeding; intercultural operations easier; uniform light/air/nutrient access; easier, cheaper harvesting; higher yield.\n   **Disadvantages:** needs a seed-drill (cost); more time/energy/technical skill; unsuitable for clay/stony soils.\n\n2. **Transplanting** — removing an actively growing seedling from the nursery and planting it in the main field.\n   **Advantages:** maintains uniform plant population; saves and makes efficient use of costly seed; allows careful nursery-stage nursing of tender seedlings; stimulates extra root production; allows cropping under otherwise unfavourable climatic timing; produces more uniform, higher-quality stand; higher yield with more uniform maturity.\n   **Disadvantages:** extends total field duration by about 7–10 days (transplant shock); raises peak-period labour and power demand; gap filling becomes necessary; crops normally direct-seeded (mustard, wheat, maize) do not perform well if transplanted.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q4",
+      "question": "What are the ideal field conditions for sowing? *[Final 2020, Final 2018]*",
+      "answer": "Soil moisture at the optimum level for germination (from rain, irrigation, drainage or conserved water); absence of surface crusting (crusting cuts O₂, raises CO₂, restricts infiltration and emergence); adequate soil aeration (avoiding oxygen deficiency in saturated soil); fine, crust-free soil structure/tilth; suitable soil temperature for the crop (managed via mulch/irrigation); appropriate light conditions for photoblastic seeds; and protection from predatory birds/animals that feed on newly sown seed.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q5",
+      "question": "Narrate the advantages and disadvantages of broadcasting method of seeding. *[Final 2022]*",
+      "answer": "**Advantages:** fast, cheap, low-labour, needs no implement, suited to mixed cropping.\n\n**Disadvantages:** uneven germination/stand, higher seed requirement, costlier weeding, difficult intercultural operations and unpredictable yield.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q6",
+      "question": "Short notes: Planting geometry, Importance of optimal plant population in crop production. *[Final 2023, Final 2020]*",
+      "answer": "**Planting geometry** is the spatial arrangement (row-to-row and plant-to-plant spacing/pattern) in which a crop is sown or transplanted, chosen to balance light interception, nutrient/water competition and ease of intercultural operation for a given crop and growing condition.\n\n**Importance of optimal plant population:** maximises resource-use efficiency and yield per unit area while minimising both overcrowding stress and wasted land.",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q7",
+      "question": "Why are seedlings raised in a nursery and then transplanted, instead of being direct seeded? *[Possible — not yet in CT/Final history]*",
+      "answer": "Seeds that are small or need extra early-stage care are raised in a protected nursery bed; some crops do not establish well from direct field seeding; transplanting lets the next crop be established immediately after the previous crop's harvest, saving field time; seedlings can be protected from pests/disease during the vulnerable early stage; and crops such as vegetables and seasonal flowers give better yield when raised as nursery seedlings before field transplanting.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q8",
+      "question": "State the field conditions required for transplanting. *[Possible — not yet in CT/Final history]*",
+      "answer": "The field must be wet, with soil moisture at or above saturation; in most cases (e.g. rice) it must first be puddled, since puddling is usually a prerequisite for successful transplanting of semi-aquatic crops.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q9",
+      "question": "Short Note: Important aspects of transplanting (rice). *[Possible — not yet in CT/Final history]*",
+      "answer": "Careful uprooting/handling of seedlings (watering, not stored dry); transplanting preferably in the afternoon or on a cloudy/rainy day; trimmed, 3–4 functional-leaf-stage seedlings; 2–3 seedlings per hill; shoot upward, root downward placement with immediate watering; root-dip treatment against insect/disease; and irrigation water below 40°C to avoid seedling injury.",
+      "marks": 2,
+      "type": "short"
+    }
+  ]
+}
