@@ -1,0 +1,83 @@
+{
+  "chapterId": "chapter_03",
+  "chapterTitle": "Crop Geography",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Define crop geography. State the factors affecting crop distribution. Explain the concept of tolerance of plant distribution. *[CT 2023, CT 2022, Final 2022]*",
+      "answer": "**Crop Geography** deals with the distribution of crops in relation to geographical position, agro-ecological factors and socio-economic conditions.\n\n**Factors affecting crop distribution:**\n• **Physical factors:** terrain/slope, topography, altitude, temperature, rainfall, frost, floods and droughts, soil conditions (fertility, type, texture, profile), drainage and groundwater table.\n• **Socio-economic factors:** land tenancy, holding size and fragmentation, labour availability, capital/investment, mechanization, energy, transport, marketing, government policy, religion.\n\n**Law/concept of tolerance:** each crop has a minimum, optimum and maximum tolerance for every environmental factor (temperature, moisture, soil pH etc.); the crop grows best near the optimum and its geographic distribution is bounded by the limits of its tolerance range — beyond these limits the crop cannot survive or produce economically, so distribution maps directly reflect the crop's physiological tolerance.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q2",
+      "question": "What is meant by Agroecological Zone (AEZ)? Define AEZ and crop zoning. Why is crop zoning important? State the benefits of crop zoning. *[Final 2024, Final 2023, Final 2021, Final 2018]*",
+      "answer": "**Agro-Ecological Zone (AEZ):** a land resource unit, defined in terms of climate, landform, soil and hydrology, that supports a specific range of land uses and crop suitability. Bangladesh is divided into 30 AEZs (grouped under several physiographic regions).\n\n**Crop zoning** is the delineation of land areas into specific zones based on agro-ecological suitability for growing particular crops.\n\n**Benefits/importance of crop zoning:** maximises land productivity by matching crop to the most suitable zone; optimises use of inputs (fertiliser, irrigation); minimises the risk of crop failure; assists regional agricultural planning, extension targeting and infrastructure investment; and supports diversification based on genuine agro-ecological advantage rather than habit.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q3",
+      "question": "Name any ten / first fifteen / first 10 AEZs of Bangladesh. Name any ten AEZs covering floodplain, basin, bil/beel, island, terrace, hill tract and coastal plain. Enlist 10 AEZs with crops grown therein. *[Final 2024, Final 2023, Final 2021, Final 2020, Final 2019, Final 2018, CT 2022]*",
+      "answer": "AEZ 1 Old Himalayan Piedmont Plain — rice, wheat, potato, sugarcane.\nAEZ 3 Tista Meander Floodplain — T.Aman, tobacco, potato, maize.\nAEZ 8 Young Brahmaputra & Jamuna Floodplain — jute, T.Aman, mustard, Boro rice.\nAEZ 9 Old Brahmaputra Floodplain — T.Aman, Boro, jute, wheat, vegetables (location of BAU farm).\nAEZ 13 Sura-Kushiyara Floodplain — Boro rice, mustard, deepwater Aman.\nAEZ 14 Gopalganj–Khulna Beels — Boro rice, deepwater rice, sesame.\nAEZ 17 Lower Meghna River Floodplain — rice, jute, pulses.\nAEZ 19 Meghna Estuarine Floodplain — coconut, betel nut, soybean, chilli.\nAEZ 26 High Barind Tract — drought-tolerant rice, pulses, oilseeds.\nAEZ 28 Madhupur Tract — jackfruit, pineapple, mustard, T.Aman.\nAEZ 29 Northern & Eastern Hills — tea, rubber, spices, pineapple, Jhum rice.\nAEZ 23 Chittagong Coastal Plain — T.Aman, watermelon, salt production, vegetables.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q4",
+      "question": "Mention the salient features of the AEZ where BAU is / BAU farm is located. *[Final 2020, Final 2019]*",
+      "answer": "**AEZ 9 — Old Brahmaputra Floodplain.** Covers large parts of Mymensingh, Jamalpur, Sherpur, Tangail and Narsingdi districts. Smooth broad ridges and basins; soil predominantly dark grey silty loam to clay loam, non-calcareous alluvium. Medium-High Land dominates, with seasonal shallow inundation during peak monsoon. Common cropping patterns: T.Aman–Mustard–Boro rice; Jute–T.Aman–Wheat/Vegetables.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q5",
+      "question": "Name the climatic zones of Bangladesh. State their salient features. *[CT 2023, Final 2022]*",
+      "answer": "Bangladesh is divided into seven distinct climatic zones (based on rainfall, temperature and humidity regime), broadly: South-Eastern zone, Eastern zone, North-Eastern zone, Northern & North-Western zone, Western zone, South-Western zone and South-Central (coastal) zone — each differing in annual rainfall total, length of the dry season, temperature extremes and susceptibility to cyclone/flood, which together shape the dominant cropping pattern of each zone.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q6",
+      "question": "Classify land types in relation to hydrology / Mention different land types of Bangladesh with examples of major crops grown therein. *[CT 2023, Final 2023, Final 2020]*",
+      "answer": "**Highland (F0)** — above normal flood level — sugarcane, vegetables, orchards, aus, spices.\n**Medium Highland-1 (F1)** — 0–90 cm seasonal inundation — HYV T.Aman, wheat, mustard, jute.\n**Medium Highland-2 (F2)** — 90–180 cm inundation — local T.Aman, deepwater Aman, Boro.\n**Medium Lowland (F3)** — 180–300 cm inundation — deepwater (broadcast) Aman, Boro.\n**Lowland (F4)** — >300 cm (beels/haors) — single-crop Boro rice only.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q7",
+      "question": "How is crop suitability assessed? Name the factors considered for crop suitability assessment. What do you mean by crop suitability assessment? *[Final 2022, Final 2021, CT 2022]*",
+      "answer": "**Crop suitability assessment** is the systematic matching of a crop's climatic and edaphic (soil) requirements against the actual climate and soil conditions of a land unit, to classify the land as highly suitable, moderately suitable, marginally suitable or not suitable for that crop.\n\n**Factors considered:** temperature regime, rainfall/moisture availability and length of growing period, soil type/texture/drainage/pH, land type (depth of flooding), and — once climatic/edaphic suitability is established — socio-economic factors (market access, infrastructure). Agro-edaphic and agro-climatic suitability maps for individual crops are produced by overlaying these layers.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q8",
+      "question": "Short note: Agro Ecological Zone (AEZ) / Agroecological zones of Bangladesh / Crop zoning. *[Final 2025, Final 2022]*",
+      "answer": "A land-resource classification unit (30 AEZs in Bangladesh) based on climate, landform, soil and hydrology, used as the basis for crop zoning (allocating the best-suited crop to each zone) to maximise productivity, optimise input use, reduce crop-failure risk and guide regional agricultural planning.",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q9",
+      "question": "Distinguish between physical geography and economic/human geography as applied to crops. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Physical geography** studies the natural environment — atmosphere, hydrosphere, biosphere, geosphere — that determines where a crop can physiologically grow.\n\n**Economic (human) geography** examines the primary, secondary, tertiary and quaternary human activities around that crop — production, processing, trade and services — that determine where it is actually grown and marketed. Crop geography sits at the intersection of the two.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q10",
+      "question": "Name the physical factors that influence agriculture. *[Possible — not yet in CT/Final history]*",
+      "answer": "Terrain and slope, topography (coastal to hill), altitude, temperature, rainfall, frost, floods and droughts, soil fertility/type/texture/profile, drainage pattern and groundwater table depth.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q11",
+      "question": "Short Note: Origin and diffusion of agriculture. *[Possible — not yet in CT/Final history]*",
+      "answer": "Agriculture originated from hunting-and-gathering societies that progressively domesticated plants and animals around ancient gene centres; crops and pastoral practices then diffused geographically through trade, migration and colonisation, giving rise to today's global pattern of crop distribution studied under agricultural/crop geography.",
+      "marks": 2,
+      "type": "short"
+    }
+  ]
+}
