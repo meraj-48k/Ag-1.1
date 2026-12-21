@@ -1,0 +1,125 @@
+{
+  "chapterId": "chapter_02",
+  "chapterTitle": "Weather and Climate",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "How does macroclimate differ from microclimate? Enlist four/five major weather elements with their measuring instruments/tools and units. *[CT 2025, CT 2024, CT 2023, CT 2022, Final 2022, Final 2018]*",
+      "answer": "**Macroclimate** is the regional climate extended over wide areas, beyond the limit of the plant canopy; it cannot be altered by the farmer and it regulates the selectivity of the crop grown in a region.\n\n**Microclimate** is the local climate generated at the land surface, usually confined within the limit of the plant canopy (e.g. climate inside a rice field); it can be altered by management (mulching, spacing, irrigation) and has no influence on which crop is selected for a region.\n\n**Weather elements, instruments and units:**\n• Temperature — Thermometer — Degrees Celsius (°C)\n• Precipitation (rain, snow) — Rain Gauge — Millimeters (mm)\n• Humidity — Hygrometer — Relative humidity (%)\n• Air pressure — Barometer — Hectopascals / millibars\n• Sunshine — Sunshine recorder (Campbell-Stokes/Pyrenograph) — Hours or minutes\n• Wind speed — Anemometer — Knots or Beaufort scale\n• Wind direction — Wind vane — Compass points or bearing in degrees\n• Cloud cover — Visual observation — Oktas (0 = clear sky, 8 = fully overcast)",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q2",
+      "question": "Distinguish between weather and climate. Name five most important weather elements that influence crop production. *[Final 2024, Final 2018]*",
+      "answer": "**Weather** is the day-to-day state of the atmosphere at a particular time and place — a complex combination of temperature, sunshine, pressure, wind, humidity, cloudiness and precipitation.\n\n**Climate** is the state of the atmosphere aggregated over a long period (20–30 years) — the sum, average, extremes and variability of weather conditions.\n\n**Five important weather elements influencing crop production:** air temperature, precipitation (rainfall), sunshine (solar radiation), humidity, and wind — each directly affects germination, photosynthesis, transpiration, pollination and ultimately yield.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q3",
+      "question": "Enlist the major weather elements and briefly describe their roles in crop production. *[Final 2021]*",
+      "answer": "• **Temperature** — governs germination, enzyme activity, growth rate and the length of the crop's phenological phases; each crop has a cardinal minimum, optimum and maximum.\n• **Precipitation** — supplies crop water requirement; uneven distribution causes either drought stress or waterlogging.\n• **Sunshine (solar radiation)** — drives photosynthesis and hence dry-matter and yield formation.\n• **Humidity** — affects transpiration rate, pollen viability and disease incidence (high humidity favours fungal disease).\n• **Wind** — aids pollination and transpiration at low speed but causes lodging and mechanical damage at high speed.\n• **Atmospheric pressure & cloud cover** — influence rainfall formation and the amount of solar radiation reaching the crop canopy.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q4",
+      "question": "Name the instruments used to measure temperature, rainfall, humidity and air pressure. Mention the units of measurement for each. *[CT 2025]*",
+      "answer": "Temperature — Thermometer — °C.\nRainfall — Rain gauge — mm.\nHumidity — Hygrometer — relative humidity (%).\nAir pressure — Barometer — hectopascals/millibars.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q5",
+      "question": "Compare the characteristics of Kharif-I and Rabi seasons / Differentiate between Kharif and Rabi seasons based on duration, weather conditions, rainfall, temperature, humidity, solar radiation and crops. *[CT 2025, CT 2024]*",
+      "answer": "**Kharif-I** (pre-monsoon, mid-March–mid-July): high temperature (28–38°C); moderate pre-monsoon showers; moderate-high humidity; high/bright sunshine; crops — Aus rice, jute, sesame, mungbean.\n\n**Kharif-II** (monsoon, mid-July–mid-November): moderately high temperature (28–35°C); heavy monsoon rainfall (70–80% of annual total); very high humidity (>85%); low sunshine due to cloud cover; crops — T.Aman rice, blackgram.\n\n**Rabi** (winter, mid-November–mid-March): low temperature (10–25°C); scanty/dry rainfall; low humidity; abundant/clear sunshine; crops — Boro rice, wheat, mustard, potato, pulses.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q6",
+      "question": "Name cropping seasons of Bangladesh with time duration. Write down the characteristics of kharif-I / kharif-II / aus, aman and boro seasons. *[CT 2023, CT 2022, Final 2023, Final 2021, Final 2020, Final 2019]*",
+      "answer": "Three main cropping seasons (by weather regime): **Kharif-I**, **Kharif-II** and **Rabi**.\n\n**Aus season:** seeded March–April, harvested July–August; grown in the warm, pre-monsoon period; photoperiod-insensitive; local varieties include B.Aus/T.Aus types; HYVs include BRRI dhan48.\n\n**Aman season:** name derived from Arabic 'Aman' = safety/stability. Rainfed monsoon season; T.Aman nursery raised June–July, transplanted July–August, harvested November–December. Local varieties: Pajam, Latishail, Jhingashail. HYVs: Dulabhog (BR5), Kiron (BR22), Dishari (BR23), BRRI dhan34/56/57/62/103.\n\n**Boro season:** fully irrigated, cool/dry season crop; transplanted December–January, harvested April–May. Local varieties: Tepi Boro, Khoya Boro. HYVs: Hashi (BR17), Shahjalal (BR18), Mongal (BR19), BRRI dhan28/29/50 (Banglamoti)/60/61/89/92.\n\n**Special/Broadcast Aman (B.Aman/floating rice):** sown March–April, harvested November–December; varieties — Katia bagdar, Godalaki, Dudhlaki.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q7",
+      "question": "Describe the rainfall pattern in Bangladesh. How does uneven seasonal rainfall distribution affect crop production? *[CT 2025, CT 2023, Final 2025, Final 2023]*",
+      "answer": "**Rainfall pattern:** annual average rainfall ranges 1500–2500 mm, rising to about 3750 mm near the eastern border. About 89.5% of rainfall is confined to the rainy season (April–October), with the heaviest rainfall (~57.9%) in June–August. Rainfall falls to near zero by January in the dry season; in the Barind tract, rain-dependent farming is highly irregular.\n\n**Effects of uneven distribution on crop production:** excessive monsoon rain causes submergence/flood damage to Aus and Aman crops; scanty winter rainfall makes irrigation mandatory for Boro, wheat and vegetables; early or delayed monsoon onset shifts sowing/transplanting schedules and reduces yield; drought in the Barind tract limits rainfed cropping intensity.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q8",
+      "question": "Briefly describe the temperature and rainfall patterns of Bangladesh. Briefly explain how rainfall and temperature influence crop cultivation. *[Final 2022, Final 2020, Final 2019]*",
+      "answer": "**Temperature:** summer maximum 38–41°C; mean maximum 26–35°C; winter (late October–mid March) average near 10°C with maximum about 14°C.\n\n**Rainfall:** annual average 1500–2500 mm, monsoon-concentrated.\n\n**Influence on cultivation:** temperature governs germination (each crop has cardinal minimum/optimum/maximum — e.g. rice: 11/32/41°C; wheat: 4/25/32°C), vegetative growth rate and pollen viability; rainfall timing dictates sowing/transplanting windows and the choice between rainfed and irrigated cropping.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q9",
+      "question": "What role does climate play in determining crop distribution and crop suitability? *[Final 2025]*",
+      "answer": "Climate sets the macro-scale boundary within which a crop can be grown — temperature and rainfall regimes determine which crops are physiologically viable in a region (e.g. tea in the cool, high-rainfall hill tracts of Sylhet; mustard in the dry, cool Rabi season); within the climatically suitable zone, crop suitability is further refined by matching cardinal temperature requirements, photoperiod sensitivity and water requirement against the local climate and soil, which underlies the Agro-Ecological Zone (AEZ) concept of crop-zoning.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q10",
+      "question": "Write down the influence of temperature on seed germination and pollen development. Briefly mention the high temperature effect on crop production. *[CT 2024, CT 2022]*",
+      "answer": "**Germination:** temperature controls the hydration, enzyme-activation and embryo-growth phases of germination; each crop has a cardinal minimum/optimum/maximum temperature (rice 11/32/41°C; wheat 4/25/32°C; maize 9/33/42°C; soybean 9/30/41°C; barley 4/22/36°C) outside which germination fails or is delayed.\n\n**Pollen development:** high temperature at the flowering stage causes pollen sterility and poor fertilisation, directly reducing grain/fruit set.\n\n**High-temperature effect on production:** accelerates respiration faster than photosynthesis (net carbon loss), shortens the grain/fruit-filling period, causes spikelet sterility in rice, and increases water stress through higher evapotranspiration — all of which reduce final yield.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q11",
+      "question": "State the prevailing weather condition during aus, aman and boro seasons in Bangladesh. *[Final 2021]*",
+      "answer": "**Aus (Kharif-I):** high temperature, moderate pre-monsoon rainfall, high sunshine.\n\n**Aman (Kharif-II):** moderately high temperature, heavy monsoon rainfall, high humidity, low sunshine (cloud cover).\n\n**Boro (Rabi):** low temperature, scanty rainfall (irrigation essential), low humidity, abundant clear sunshine.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q12",
+      "question": "Describe the key features of rice seasons of Bangladesh mentioning two rice varieties from each season. *[Final 2020, CT 2018]*",
+      "answer": "**Aus:** warm, pre-monsoon, photoperiod-insensitive — e.g. BRRI dhan48, BR26.\n\n**Aman:** rainfed monsoon, mostly photoperiod-sensitive — e.g. BRRI dhan34, BRRI dhan49 (HYV); Pajam, Jhingashail (local).\n\n**Boro:** fully irrigated, cool/dry season, highest-yielding — e.g. BRRI dhan28, BRRI dhan29.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q13",
+      "question": "Short note: Cropping seasons of Bangladesh / Rice seasons of Bangladesh. *[Final 2025, Final 2022, Final 2021, Final 2020, Final 2018]*",
+      "answer": "Three weather-based cropping seasons: **Kharif-I** (mid-March–mid-July), **Kharif-II** (mid-July–mid-November), **Rabi** (mid-November–mid-March). Within these, rice is grown in three overlapping seasons — **Aus**, **Aman** (T.Aman/B.Aman) and **Boro** — each with its own sowing/transplanting and harvesting window and its own set of local and HYV varieties.",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q14",
+      "question": "Define meteorology, agrometeorology and climatology. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Meteorology** is the scientific study of the atmosphere and its day-to-day changes, used especially for weather forecasting.\n\n**Agrometeorology** is the portion of meteorology specifically related to crop production.\n\n**Climatology** is the scientific study of climate — the causes and long-term effects of variation in weather at regional and global levels, including how climate changes over time.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q15",
+      "question": "What is Mesoclimate/Topoclimate? Give examples. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Mesoclimate (topoclimate)** is a local variant of macroclimate caused by topography, vegetation or human activity — intermediate in scale between macroclimate and microclimate.\n\n**Examples:** the climate of a ravine (deep narrow valley), over a large lake, or within a large city (urban heat island).",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q16",
+      "question": "Name the common forms of precipitation. *[Possible — not yet in CT/Final history]*",
+      "answer": "Rain (drops >0.5 mm diameter), fog (condensed water vapour near the ground), dew (condensation at 100% relative humidity), snow (ice crystals formed below 0°C) and hail (ice pellets >5 mm diameter).",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q17",
+      "question": "Short Note: Cardinal temperature. *[Possible — not yet in CT/Final history]*",
+      "answer": "The **cardinal temperature** of a crop is the set of minimum, optimum and maximum temperatures within which the crop can survive and grow normally.\n\nFor rice: minimum 10–12°C, optimum 30–32°C, maximum 36–38°C.\n\nFor wheat: minimum 3–4°C, optimum 25°C, maximum 30–32°C.\n\nGrowth and germination fail or are injured outside this range (chilling/freezing injury at the low end, heat stress at the high end).",
+      "marks": 2,
+      "type": "short"
+    }
+  ]
+}
