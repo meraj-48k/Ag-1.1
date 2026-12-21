@@ -1,0 +1,76 @@
+{
+  "chapterId": "chapter_05",
+  "chapterTitle": "Tillage and Tilth",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is Tillage? Define tillage and tilth. Classify different tillage systems / primary and secondary tillage. *[CT 2024, CT 2018, Final 2024, Final 2023, Final 2022, Final 2021, Final 2020, Final 2019, Final 2018, CT 2016]*",
+      "answer": "**Tillage** is the working of the surface soil with implements to bring about desirable physical, chemical and biological changes, ensuring proper germination and growth of the crop; mechanically it is the manipulation of soil into a desired condition (pulverization, cutting, movement) to change structure, kill weeds and manage residues.\n\n**Tilth** is the physical condition of soil — loose, friable, crumby — resulting from tillage, that is favourable for crop production; soil in this ideal condition is said to be a good seedbed.\n\n**Classification of tillage systems (full hierarchy):**\n• By season: On-season tillage (Preparatory → Primary + Secondary; and Intertillage) and Off-season tillage (Post-harvest, Summer, Winter, Fallow tillage).\n• By soil moisture: Dry tillage and Wet tillage (puddling).\n• By extent of soil disturbance: Conventional tillage and Conservation tillage (Zero/Minimum/Ridge/Strip tillage; Subsoiling).\n• Special-purpose tillage: Blind tillage, Clean tillage, Mulch tillage, Contour tillage.\n\n**Primary tillage** is the first deep opening of compact soil after the previous crop's harvest (country plough, mouldboard plough, tractor/power-tiller implements).\n**Secondary tillage** is the lighter, finer operation afterward (harrowing, planking) to clean, break clods, level and incorporate manure/fertiliser.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q2",
+      "question": "Write down the objectives/purposes of tillage. What are the objectives of tillage and how does it affect soil characteristics? *[Final 2025, Final 2022, Final 2020, CT 2016]*",
+      "answer": "**Purposes of tillage:** to prepare a good seedbed for germination; to create soil conditions suited to better crop growth; to control weeds effectively; to improve the soil's capacity to absorb rainwater; to mix manure/fertiliser uniformly into the soil; to aerate the soil; to provide adequate seed-soil contact for water uptake by roots; and to remove the hard pan and increase effective soil depth.\n\n**Effect on soil:**\n• Physically — cuts/breaks clods and crusts, improves infiltration/porosity/temporary water storage, influences soil thermal properties;\n• Chemically — accelerates weathering, reclaims problem soils, expels toxic gases from waterlogged soil, affects nutrient (P, K) availability through its effect on soil water/air/temperature;\n• Biologically — controls weeds and soil-borne pests, provides a favourable habitat for seedling emergence and beneficial soil flora/fauna, and improves root anchorage and penetration.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q3",
+      "question": "What is tilth? Write down the characteristics/characteristic features of an ideal tilth. Why does tilth differ from crop to crop? *[CT 2024, CT 2022, Final 2025, Final 2024, Final 2023, Final 2021, Final 2019, Final 2018, CT 2016]*",
+      "answer": "**Tilth** is the physical condition of soil — loose, friable, crumby — resulting from tillage, that is favourable for crop production.\n\n**Characteristics of an ideal tilth:**\n1. A continuous system of wide pores from the surface to the water table, through which surplus water can move rapidly.\n2. These pores must be stable enough to persist for several years.\n3. Sufficient volume between pores to hold as much water as possible against drainage.\n4. Surface soil crumby, with crumbs large enough not to blow away but small enough to allow good seed germination.\n5. Soil sufficiently un-sticky to retain individuality of crumbs when implements move over it.\n\n**Determinants of tilth:** soil texture, soil structure, organic-matter content and weather (wetting-drying/tillage history).\n\n**Why tilth differs by crop:** small-seeded crops (mustard, sesame) need fine tilth for close seed-soil contact and shallow sowing; bold-seeded crops (maize, gram) tolerate coarser tilth; wetland crops such as rice need a puddled (not crumb) tilth to reduce percolation.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q4",
+      "question": "State the advantages of conservation tillage. Briefly describe the prospects and constraints of adopting conservation tillage in Bangladesh. *[Final 2022, Final 2023, Final 2019]*",
+      "answer": "**Advantages:** conserves water (mulch reduces evaporation); reduces erosion by protecting topsoil; reduces soil compaction; raises organic-matter content and improves soil condition; provides habitat for natural enemies of pests; lowers overall production cost.\n\n**Constraints in Bangladesh:** requires careful, more knowledge-intensive farm management; can increase pest population and weed competition initially; higher carry-over risk of insect pests/disease from crop residue; uneven distribution of organic matter; limited availability of suitable zero-till/strip-till machinery and farmer awareness at the smallholder level — though prospects are strong given rising fuel/labour costs and the proven water and cost savings on rice-based systems (e.g. unpuddled transplanting, strip tillage for maize/wheat).",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q5",
+      "question": "Write short note on plough pan. What kinds of physical changes occur due to tillage? How does tillage affect crop growth and yield? *[CT 2024, Final 2021, Final 2020, Final 2019, Final 2018]*",
+      "answer": "**Plough pan:** a soil layer of high bulk density and low total porosity, 1–2 inches thick, formed just below the regular depth of tillage due to repeated ploughing at the same depth; very common in Bangladesh paddy soils where rice is puddled year after year with a country plough. It restricts root penetration, drainage and infiltration.\n\n**Physical changes due to tillage:** cutting/breaking of clods and crusts; modification of porosity, aeration, infiltration and water-holding capacity; change in soil thermal properties (loosened soil has lower heat capacity due to more air).\n\n**Effect on crop growth and yield:** well-timed tillage improves germination, root penetration, nutrient and water availability, and weed/pest control, all raising yield; conversely, excessive or poorly timed tillage destroys structure, forms a plough pan, increases erosion and can depress yield.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q6",
+      "question": "What are the determinants of ploughing? How do the determinants influence the ploughing quality? *[Final 2019, Final 2018]*",
+      "answer": "**Depth of ploughing:** 12–20 cm desirable for field crops (10–20 cm for shallow-rooted, 15–30 cm for deep-rooted crops) — too shallow fails to loosen the root zone, too deep brings up infertile subsoil.\n\n**Time of ploughing:** governed by soil moisture — dry heavy soil is hard to open and throws up large clods, while wet soil gets puddled/compacted and hardens into clods on drying; the ideal is to plough at 'workable' (Joe) moisture condition.\n\n**Number of ploughings:** depends on soil type (heavy soils need 3–6, light soils 1–3), weed load and crop residue, and the crop to be grown (radish/tobacco need more; betel vine needs fewer).\n\n**Frequency/thoroughness:** over-frequent tillage pulverises soil to dust, breaks down aggregates and increases erosion; if rain follows tillage, the surface can puddle and later crust, mechanically resisting seedling emergence and root growth.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q7",
+      "question": "Short notes: Conservation tillage, Zero tillage, Plough pan, Tilth, Determinants of ploughing. *[Final 2025, Final 2023, Final 2022, Final 2019, Final 2018]*",
+      "answer": "**Conservation tillage:** any tillage practice that reduces wind/water erosion through reduced soil disturbance while retaining at least 30% crop residue on the surface.\n\n**Zero/no tillage:** the soil is left undisturbed between harvest and the next planting; seed is placed through residue with minimal opening of the soil, tilled only at the point of planting.\n\n**Plough pan:** a soil layer of high bulk density and low total porosity, 1–2 inches thick, formed just below the regular depth of tillage due to repeated ploughing at the same depth.\n\n**Tilth:** the physical condition of soil — loose, friable, crumby — resulting from tillage, that is favourable for crop production.\n\n**Determinants of ploughing:** depth, time, number, and frequency/thoroughness of ploughing.",
+      "marks": 2,
+      "type": "short"
+    },
+    {
+      "id": "q8",
+      "question": "Differentiate between minimum tillage, ridge tillage and strip tillage. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Minimum tillage** is the least tillage needed to prepare a seedbed adequate for germination, establishment and weed control.\n\n**Ridge tillage** plants the crop on pre-formed ridges re-used (and re-formed) over several seasons without disturbing the furrow soil, e.g. potato.\n\n**Strip tillage** tills only a narrow strip for the seed row, leaving the rest of the field undisturbed — a modified no-till system useful in poorly drained soils since the untilled strips aid drainage and the tilled strip warms faster.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q9",
+      "question": "List the advantages and disadvantages of conventional tillage. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Advantages:** destroys pest shelters and disrupts pest life cycles; exposes pests to predators; distributes nutrients through the soil; aerates the soil; controls weeds; eases other farm operations.\n\n**Disadvantages:** destroys soil cover and structure; increases erosion and moisture loss; disrupts beneficial soil organisms; requires more labour.",
+      "marks": 5,
+      "type": "broad"
+    },
+    {
+      "id": "q10",
+      "question": "Short Note: Puddling. *[Possible — not yet in CT/Final history]*",
+      "answer": "**Puddling** is wet tillage — repeated ploughing of a flooded field until the soil becomes soft and muddy — that creates an impervious subsurface layer to reduce percolation loss and provide a soft seedbed for transplanted rice; it also incorporates green manure/weeds and hastens seedling establishment, though it destroys soil structure and can intensify plough-pan formation.",
+      "marks": 2,
+      "type": "short"
+    }
+  ]
+}
